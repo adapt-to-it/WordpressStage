@@ -626,3 +626,9 @@ This project uses the following open-source software:
 [![GitHub stars](https://img.shields.io/github/stars/maxabba/WordpressStage?style=social)](https://github.com/maxabba/WordpressStage)
 [![GitHub forks](https://img.shields.io/github/forks/maxabba/WordpressStage?style=social)](https://github.com/maxabba/WordpressStage/fork)
 [![GitHub issues](https://img.shields.io/github/issues/maxabba/WordpressStage)](https://github.com/maxabba/WordpressStage/issues)
+
+---
+
+## Quick file sharing
+
+Learn how to quickly share files locally and remotely: [droplnk.app](https://droplnk.app) · [droplnk.app/s/](https://droplnk.app/s/)
